@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+artifacts/*
+!artifacts/lazy_cache_full13_seeded.npz
+!artifacts/.gitkeep
+
+.DS_Store
